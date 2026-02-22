@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "verbatimModuleSyntax": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@studio/shared-types": ["packages/shared-types/src/index.ts"],
+      "@studio/ai-core": ["packages/ai-core/src/index.ts"],
+      "@studio/image-engine": ["packages/image-engine/src/index.ts"],
+      "@studio/tts-engine": ["packages/tts-engine/src/index.ts"],
+      "@studio/video-engine": ["packages/video-engine/src/index.ts"]
+    }
+  }
+}

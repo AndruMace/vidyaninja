@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(130, 168, 255, 0.18), transparent 40%),
+    radial-gradient(circle at 80% 0%, rgba(179, 157, 255, 0.12), transparent 35%),
+    linear-gradient(180deg, #090f1f 0%, #050913 100%);
+  color: #e6edff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  @apply rounded-2xl border border-border bg-panel/85 shadow-card backdrop-blur;
+}
+
+.input {
+  @apply w-full rounded-xl border border-border bg-ink/70 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-accent;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-blue-300 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl border border-border bg-ink/60 px-4 py-2 text-sm font-medium text-slate-100 transition hover:border-accent/60 hover:bg-ink;
+}
